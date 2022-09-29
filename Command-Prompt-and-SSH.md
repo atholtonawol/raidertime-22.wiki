@@ -1,0 +1,68 @@
+* Windows: Press start, type `cmd` and open the command prompt
+* If you are copy/pasting the commands, be careful not to copy an extra space before/after the command. To paste in the Windows command prompt, right click on the window.
+* Note: I will be using the terms command prompt, console, and terminal interchangeably.
+* Tip: While using the console, instead of retyping a command you have already run once, you can press up to autofill your last used command. If you keep pressing up/down, you can go through your whole history of previously used commands.
+
+## Basic commands
+`<arguments>` are required, `[arguments]` are optional
+Do not put the brackets around the arguments when you use the commands
+
+`cd <directory>` - Move into another directory (to move up into the directory above your current one, type `cd ..`)
+
+`dir` (Windows) / `ls` (Linux) - List all files and directories (folders) in a directory
+
+`cp <file> <destination>` - Copy a file to the destination
+
+`mv <file> <destination>` - Move a file to the destination. Can be used to rename files, by specifying a new filename in place of a destination
+
+`rm <file> [-r]` - Deletes a file. ***Cannot be undone, there is no recycle bin.*** Add `-r` if you are deleting a directory.
+
+`ssh <user>@<server ip/url>` - Connect to an external machine’s terminal, such as the Bluehost server. 
+
+
+## Make a bash script executable
+
+`chmod +x <filename>`
+
+Run script with `./<filename>`
+
+You have to do this to run scripts like `sync_github.sh` or `update_from_github.sh` on Linux.
+
+
+## SSH
+
+`ssh <user>@<server ip/url>` - Connect to an external machine’s terminal, such as the Bluehost server. This lets you run commands on the server machine. 
+
+* The first time you connect to a server, it will ask for a confirmation. Say yes, then type the password.
+* Press Ctrl+D to disconnect from the server
+* School Chromebooks don't have access to a terminal. If you open a repl in repl.it, there is a tab called Shell with a terminal you can use.
+* If you are using SSH on repl.it's terminal, it may ask you to install SSH when you run the command. Say yes.
+
+
+## Copy contents of Github to the server:
+Modify instructions as needed. After following these steps, your changes should be reflected when you refresh the website.
+
+1. Open command prompt
+
+Run: `ssh ahsraid1@ahsraidertime.org`
+
+Password: `AtholtonRT2122!`
+
+2. Use the sync script to clone the repo to the server, OR follow the manual steps below (not recommended)
+
+`./sync_github.sh`
+
+### Manually
+2. Go to repositories directory:
+
+`cd public_html/repositories`
+
+3. Delete existing repo folder. Run this command, then type y twice to confirm the delete. **Be careful, deleting a file cannot be undone!**
+
+`rm raidertime-22 -r`
+
+4. Clone repo from Github:
+
+`git clone https://github.com/atholtonawol/raidertime-22.git`
+
+
