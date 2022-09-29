@@ -65,4 +65,22 @@ Password: `AtholtonRT2122!`
 
 `git clone https://github.com/atholtonawol/raidertime-22.git`
 
+**Ignore this**
 
+Using a Windows bat script to download/upload to Github in place of Github Desktop doesnt work
+
+bat file on local windows machines - sync.bat:
+ssh [ahsraid1@ahsraidertime.org](mailto:ahsraid1@ahsraidertime.org) “./sync_github[.sh??]”
+
+
+
+make a script that can download everything from github to the local machine
+
+maybe make an addition to sync.bat that uploads everything from the local machine to the github before copying the github to the server
+
+alternatively, have everyone use live weave, gitpod
+
+
+Gitpod:
+Give all permissions to access github under settings, integrations
+Install extension PHP tools, PHP debug
