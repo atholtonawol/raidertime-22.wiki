@@ -65,7 +65,7 @@ Password: `AtholtonRT2122!`
 
 `git clone https://github.com/atholtonawol/raidertime-22.git`
 
-**Ignore this**
+## Ignore this
 
 Using a Windows bat script to download/upload to Github in place of Github Desktop doesnt work
 
