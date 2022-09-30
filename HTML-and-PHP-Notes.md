@@ -8,7 +8,9 @@
 
 ## File paths (read this to put images in the site)
 
-**This may only apply to file paths in HTML. Further testing is needed to see if this applies to PHP/Javascript too.**
+**THIS INFO IS OUTDATED. The issue was fixed by adding the line `<base href="/home4/ahsraid1/public_html/repositories/raidertime-22/" target="_blank">` between the `<head>` tags in `index.php`. File paths *do not* need to start with `repositories/raidertime-22`.**
+
+This may only apply to file paths in HTML. Further testing is needed to see if this applies to PHP/Javascript too.
 
 TLDR - All file paths in your code should start with the repositories folder: `repositories/raidertime-22/.../myfile`
 * Normally when linking to an image or other file in an HTML file, you either need to use the absolute file path or the local file path to the image.
