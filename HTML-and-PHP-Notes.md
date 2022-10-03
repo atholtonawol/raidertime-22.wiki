@@ -12,7 +12,7 @@
 
 This may only apply to file paths in HTML. Further testing is needed to see if this applies to PHP/Javascript too.
 
-TLDR - All file paths in your code should start with the repositories folder: `repositories/raidertime-22/.../myfile`
+TLDR - File paths are case sensitive. All file paths in your code should start with the repositories folder: `repositories/raidertime-22/.../myfile`
 * Normally when linking to an image or other file in an HTML file, you either need to use the absolute file path or the local file path to the image.
 * Absolute file paths start from the root (top) directory:  
 `/home4/ahsraid1/public_html/repositories/raidertime-22/assets/myimage.png`
