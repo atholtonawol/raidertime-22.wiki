@@ -21,7 +21,7 @@ Run it with `./sync_github.sh` after connecting to the server with SSH.
 This script creates a backup of the current `raidertime-22` repo as it is saved on the Bluehost server. Then, it replaces `raidertime-22` with the most up to date version of the repo from Github.
 
 ### `index.php`
-This is the file that Bluehost first loads when a person visits the website. Because it is not in the repository folder, the only way to edit it is directly through Bluehost, which is very inconvenient. To fix this, `index.php` only runs a single line of PHP that calls `main.php` in the repository, `require “repositories/raidertime-22/index.php”`. This way, you can easily edit `main.php` in the repository and `index.php` will automatically grab those changes. 
+This is the file that Bluehost first loads when a person visits the website. Because it is not in the repository folder, the only way to edit it is directly through Bluehost, which is very inconvenient. To fix this, `index.php` only runs a single line of PHP that calls `main.php` in the repository, `require “repositories/raidertime-22/main.php”`. This way, you can easily edit `main.php` in the repository and `index.php` will automatically grab those changes. 
 
 Because of this, *you do not need to edit `index.php` to make changes to the site.* Only make changes to `main.php`.
 
