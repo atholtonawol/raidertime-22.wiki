@@ -4,12 +4,18 @@
 * Tip: While using the console, instead of retyping a command you have already run once, you can press up to autofill your last used command. If you keep pressing up/down, you can go through your whole history of previously used commands.
 
 ## Basic commands
+
+**Notes:**
+
 `<arguments>` are required, `[arguments]` are optional
-Do not put the brackets around the arguments when you use the commands
 
-`cd <directory>` - Move into another directory (to move up into the directory above your current one, type `cd ..`)
+Do not put the brackets around the arguments when you use the commands.
 
-`dir` (Windows) / `ls` (Linux) - List all files and directories (folders) in a directory
+**Commands:**
+
+`cd <directory>` - Move into another directory (to move up into the directory above your current one, type `cd ..`). A directory is another name for a folder.
+
+`dir` (Windows) / `ls` (Linux) - List all files and directories (folders) in a directory. The Raider Time site (the Bluehost server) is hosted on a Linux server.
 
 `cp <file> <destination>` - Copy a file to the destination
 
@@ -17,7 +23,7 @@ Do not put the brackets around the arguments when you use the commands
 
 `rm <file> [-r]` - Deletes a file. ***Cannot be undone, there is no recycle bin.*** Add `-r` if you are deleting a directory.
 
-`ssh <user>@<server ip/url>` - Connect to an external machine’s terminal, such as the Bluehost server. 
+`ssh <user>@<server ip/url>` - Connect to an external machine’s terminal, such as the Bluehost server. The login details for the Bluehost server are in the Google folder under `Useful Documents/Logins`. Note that when you type the password, no characters will appear on screen, not even *. It’s not a glitch, that’s what's supposed to happen.
 
 
 ## Make a bash script executable
