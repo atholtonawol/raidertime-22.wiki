@@ -1,5 +1,5 @@
 * Windows: Press start, type `cmd` and open the command prompt
-* If you are copy/pasting the commands, be careful not to copy an extra space before/after the command. To paste in the Windows command prompt, right click on the window.
+* If you are copy/pasting the commands, be careful not to copy an extra space before/after the command. To paste in the Windows command prompt, right click on the window. `Control+V` does not work. `Control+C` does, but if you use it while the command prompt is running a command, it may cause the current action to immediately stop without finishing.
 * Note: I will be using the terms command prompt, console, and terminal interchangeably.
 * Tip: While using the console, instead of retyping a command you have already run once, you can press up to autofill your last used command. If you keep pressing up/down, you can go through your whole history of previously used commands.
 
