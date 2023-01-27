@@ -1,9 +1,9 @@
-The 2022-23 Bluehost server is set up as follows:
+The 2022-23 Bluehost server file system is set up as follows:
 <pre>
 ahsraid1
  └──┬ sync_github.sh <b>(Use to sync Github to Bluehost server)</b>
     ├ public_html
-    ├ index.php <b>(Do not edit!)</b>
+    ├ index.php <b>(Don't need to edit)</b>
     ├ <i>Wordpress files</i> <b>(Most start with ‘wp’, do not delete!)</b>
     └ repositories
        └──┬ update_from_github.sh
@@ -23,7 +23,7 @@ This script creates a backup of the current `raidertime-22` repo as it is saved 
 ### `index.php`
 This is the file that Bluehost first loads when a person visits the website. Because it is not in the repository folder, the only way to edit it is directly through Bluehost, which is very inconvenient. To fix this, `index.php` only runs a single line of PHP that calls `main.php` in the repository, `require “repositories/raidertime-22/main.php”`. This way, you can easily edit `main.php` in the repository and `index.php` will automatically grab those changes. 
 
-Because of this, *you do not need to edit `index.php` to make changes to the site.* Only make changes to `main.php`.
+Because of this, *you do not need to edit `index.php` to make changes to the site unless you really know what you are doing.* Only make changes to `main.php`. 
 
 ### `main.php`
 The home page of the site. Every part of the website should either be in this file, or be in another file that is linked to by `main.php`.
