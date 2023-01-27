@@ -45,6 +45,7 @@ Run script with `./<filename>`
 * School Chromebooks don't have access to a terminal. If you open a repl in repl.it, there is a tab called Shell with a terminal you can use.
 * If you are using SSH on repl.it's terminal, it may ask you to install SSH when you run the command. Say yes.
 * The login details for the Bluehost server are in the Google folder under `Useful Documents/Logins`. 
+* *Don't put login details on the wiki. This wiki is publicly accessible and anybody can see it.*
 
 
 
