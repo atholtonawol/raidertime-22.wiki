@@ -23,7 +23,7 @@ Do not put the brackets around the arguments when you use the commands.
 
 `rm <file> [-r]` - Deletes a file. ***Cannot be undone, there is no recycle bin.*** Add `-r` if you are deleting a directory.
 
-`ssh <user>@<server ip/url>` - Connect to an external machine’s terminal, such as the Bluehost server. See the [SSH](https://github.com/atholtonawol/raidertime-22/wiki/Command-Prompt-and-SSH#ssh) section below.
+`ssh <user>@<server ip/url>` - Connect to an external machine’s terminal, such as the Bluehost server. See the [[SSH|Command Prompt and SSH#ssh]] section below.
 
 
 ## Make a bash script executable
