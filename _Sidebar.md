@@ -7,4 +7,5 @@
 * [[HTML and PHP Notes]]
 * [[Repl.it Guide]]
 * [[SQL]]
+* [[Tips for Setting Up your Development Environment and Working as a Group]]
 * [[Website Setup and File Layout]]
