@@ -23,16 +23,16 @@ Do not put the brackets around the arguments when you use the commands.
 
 `rm <file> [-r]` - Deletes a file. ***Cannot be undone, there is no recycle bin.*** Add `-r` if you are deleting a directory.
 
-`ssh <user>@<server ip/url>` - Connect to an external machine’s terminal, such as the Bluehost server. The login details for the Bluehost server are in the Google folder under `Useful Documents/Logins`. Note that when you type the password, no characters will appear on screen, not even *. It’s not a glitch, that’s what's supposed to happen.
+`ssh <user>@<server ip/url>` - Connect to an external machine’s terminal, such as the Bluehost server. See the [SSH](https://github.com/atholtonawol/raidertime-22/wiki/Command-Prompt-and-SSH#ssh) section below.
 
 
 ## Make a bash script executable
 
+You have to do this to run scripts like `sync_github.sh` or `update_from_github.sh` on Linux. (These two files have already been made executable, you don't have to follow this process for them.) This only needs to be done once per file.
+
 `chmod +x <filename>`
 
 Run script with `./<filename>`
-
-You have to do this to run scripts like `sync_github.sh` or `update_from_github.sh` on Linux.
 
 
 ## SSH
@@ -40,13 +40,16 @@ You have to do this to run scripts like `sync_github.sh` or `update_from_github.
 `ssh <user>@<server ip/url>` - Connect to an external machine’s terminal, such as the Bluehost server. This lets you run commands on the server machine. 
 
 * The first time you connect to a server, it will ask for a confirmation. Say yes, then type the password.
+* Note that when you type the password, no characters will appear on screen, not even *. It’s not a glitch, that’s what's supposed to happen.
 * Press Ctrl+D to disconnect from the server
 * School Chromebooks don't have access to a terminal. If you open a repl in repl.it, there is a tab called Shell with a terminal you can use.
 * If you are using SSH on repl.it's terminal, it may ask you to install SSH when you run the command. Say yes.
+* The login details for the Bluehost server are in the Google folder under `Useful Documents/Logins`. 
+
 
 
 ## Copy contents of Github to the server:
-Modify instructions as needed. After following these steps, your changes should be reflected when you refresh the website.
+Modify instructions as needed. After following these steps, your changes should be reflected when you refresh the website. Sometimes, even refreshing wont update the site with your changes. In this case, open your browser's settings and clear the cache to force the site to reload.
 
 1. Open command prompt
 
@@ -56,7 +59,7 @@ Password: `AtholtonRT2122!`
 
 2. Use the sync script to clone the repo to the server, OR follow the manual steps below (not recommended)
 
-`./sync_github.sh`
+Run: `./sync_github.sh`
 
 ### Manually
 2. Go to repositories directory:
