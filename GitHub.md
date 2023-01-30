@@ -5,9 +5,27 @@
 
 **GitHub** - An online service that hosts your Git repository and allows multiple people to collaborate on a project using a single repository. [Click here for a simple description of the difference between Git and GitHub.](https://www.reddit.com/r/github/comments/g5030w/comment/fo0kmuc/)
 
-## Branches
+## Integrating GitHub with an IDE
 
-Github repositories can be split into branches. A branch allows you to make test changes to the repository while developing, without affecting the main codebase. By default, every repository's main codebase is stored in the main branch. When you want to make a change to any file, you must create your own branch to work in. If everybody were to work on the main branch at the same time, people's code would get overwritten. (Imagine if you open a file called `login.php` to work on, and then your friend also opens `login.php`. While you type, your updates are not automatically updated in your friend's editor like they would in a program like Google Docs. Let's say that you save and close `login.php` first, and then your friend does. Since your changes were not updated in your friend's editor, when your friend saves their changes, your changes will be overwritten.)
+**GitHub Desktop** - A desktop app that makes it easy to sync code between your machine and a repository hosted on GitHub. By syncing code to your computer, you can install and use a proper IDE (integrated development environment, for example: Eclipse, Visual Studio Code) instead of a slow web-based one (or worse, directly editing in GitHub's text editor). 
+
+* Many IDEs allow you to integrate GitHub directly into the IDE, meaning you might not need GitHub Desktop. How this works varies depending on what editor/IDE you are using.
+* If you are developing on your own computer, I strongly recommend you install an IDE (and GitHub Desktop if your IDE does not provide GitHub integration). Sadly, school computers are locked down and the IT department refuses to let us install GitHub Desktop or any IDE besides Eclipse, so you have to use a web-based editor. School computers do have Notepad++, which can be used for writing code, but it's not ideal. Most applications also cannot be installed on a Chromebook.
+* Even web-based editors often allow you to integrate themselves with GitHub, so you don't have to manually copy and paste your code into GitHub.
+* GitHub has a web-based version of Visual Studio Code built right in! On any page in your repository, press `.` (period) and your repository will be opened in VS Code. It is still slower than installing the desktop version of VS Code, but it works.
+* Semi-unrelated note: "Visual Studio" (often seen with the release year at the end of the name) and "Visual Studio Code" are two completely separate IDEs. Visual Studio is a heavier, more complicated IDE used for C++ and other languages. "Visual Studio Code" is a bit more general purpose, and works better for web design.
+
+
+
+
+## Using Branches
+
+Github repositories can be split into branches. A branch allows you to make test changes to the repository while developing, without affecting the main codebase. By default, every repository's main codebase is stored in the main branch. When you want to make a change to any file, you must create your own branch to work in. Once you are finished making your changes and know that your code works, your changes can be merged back into the main branch. If everybody were to work on the main branch at the same time, people's code would get overwritten.
+
+For example, imagine you open a file called `login.php` to work on, and then your friend also opens `login.php`. While you type, your updates are not automatically updated in your friend's editor like they would in a program like Google Docs. Let's say that you save and close `login.php` first, and then your friend does. Since your changes were not updated in your friend's editor, when your friend saves their changes, your changes will be overwritten.
+
+To use branches:
+1. 
 
 ## Working with others on GitHub
 
