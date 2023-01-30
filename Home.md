@@ -1,4 +1,4 @@
-Welcome to the Atholton Raider Time Website wiki! Use the sidebar on the right to view pages ─────────────>
+**Welcome to the Atholton Raider Time Website wiki! Use the sidebar on the right to view pages ─────────────>**
 
 These are the notes taken while working on the 2022-23 Atholton Raider time site. This information should be useful for both current (2022-23) and future students working on the site.
 
