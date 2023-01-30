@@ -7,10 +7,9 @@
 
 ## Working with others on GitHub
 
-Github users must be invited to collaborate on the repository. Users can be invited in the Collaborators tab in the repository settings.
-
-Dont all just log in to the atholtonawl acct
-Dont edit files at hte same time
+* Github users must be invited to collaborate on the repository. Users can be invited in the Collaborators tab in the repository settings. Setting the repository to public simply allows others to view your code, not edit it. (Plus, it would be a very bad idea to let anybody on the internet have the ability to edit the site.)
+* I recommend that everyone logs on to their own GitHub accounts instead of everyone logging on to the atholtonawol account. This will help keep everyone's edits separated and make it easier to track who did what.
+* Dont edit files at the same time
 
 ## Visual Studio in GitHub
 
