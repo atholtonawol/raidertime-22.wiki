@@ -13,10 +13,7 @@
 * If you are developing on your own computer, I strongly recommend you install an IDE (and GitHub Desktop if your IDE does not provide GitHub integration). Sadly, school computers are locked down and the IT department refuses to let us install GitHub Desktop or any IDE besides Eclipse, so you have to use a web-based editor. School computers do have Notepad++, which can be used for writing code, but it's not ideal. Most applications also cannot be installed on a Chromebook.
 * Even web-based editors often allow you to integrate themselves with GitHub, so you don't have to manually copy and paste your code into GitHub.
 * GitHub has a web-based version of Visual Studio Code built right in! On any page in your repository, press `.` (period) and your repository will be opened in VS Code. It is still slower than installing the desktop version of VS Code, but it works.
-* Semi-unrelated note: "Visual Studio" (often seen with the release year at the end of the name) and "Visual Studio Code" are two completely separate IDEs. Visual Studio is a heavier, more complicated IDE used for C++ and other languages. "Visual Studio Code" is a bit more general purpose, and works better for web design.
-
-
-
+* Semi-unrelated note: "Visual Studio" (often seen with the release year at the end of the name) and "Visual Studio Code" are two completely separate IDEs. Visual Studio is a heavier, more complicated IDE used for C++ and other languages. Visual Studio Code is a bit more general purpose, and works better for web design.
 
 ## Using Branches
 
