@@ -13,6 +13,7 @@
 * If you are developing on your own computer, I strongly recommend you install an IDE (and GitHub Desktop if your IDE does not provide GitHub integration). Sadly, school computers are locked down and the IT department refuses to let us install GitHub Desktop or any IDE besides Eclipse, so you have to use a web-based editor. School computers do have Notepad++, which can be used for writing code, but it's not ideal. Most applications also cannot be installed on a Chromebook.
 * Even web-based editors often allow you to integrate themselves with GitHub, so you don't have to manually copy and paste your code into GitHub.
 * GitHub has a web-based version of Visual Studio Code built right in! On any page in your repository, press `.` (period) and your repository will be opened in VS Code. It is still slower than installing the desktop version of VS Code, but it works.
+* Repl.it is another option for writing code online. I personally have never liked it much since it's a bit slow, but it does have GitHub integration and you can see if it works for you.
 * Semi-unrelated note: "Visual Studio" (often seen with the release year at the end of the name) and "Visual Studio Code" are two completely separate IDEs. Visual Studio is a heavier, more complicated IDE used for C++ and other languages. Visual Studio Code is a bit more general purpose, and works better for web design.
 
 ## Using Branches
@@ -21,7 +22,8 @@ Github repositories can be split into branches. A branch allows you to make test
 
 For example, imagine you open a file called `login.php` to work on, and then your friend also opens `login.php`. While you type, your updates are not automatically updated in your friend's editor like they would in a program like Google Docs. Let's say that you save and close `login.php` first, and then your friend does. Since your changes were not updated in your friend's editor, when your friend saves their changes, your changes will be overwritten.
 
-To use branches:
+### To use branches:
+
 1. 
 
 ## Working with others on GitHub
@@ -29,10 +31,6 @@ To use branches:
 * Github users must be invited to collaborate on the repository. Users can be invited in the Collaborators tab in the repository settings. Setting the repository to public simply allows others to view your code, not edit it. (Plus, it would be a very bad idea to let anybody on the internet have the ability to edit the site.)
 * I recommend that everyone logs on to their own GitHub accounts instead of everyone logging on to the atholtonawol account. This will help keep everyone's edits separated and make it easier to track who did what.
 * Dont edit files at the same time
-
-## Visual Studio in GitHub
-
-Press period
 
 ## Ignore this
 
