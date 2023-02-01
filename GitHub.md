@@ -36,7 +36,11 @@ These instructions apply to the GitHub website, GitHub Desktop, and most IDEs wi
 
 5. If the branches cannot automatically merge, you need to resolve the merge conflict. A conflict occurs when somebody else has pushed changes to the branch you are merging into, after you created your own branch. GitHub can't automatically know who's code should go where in the file. Resolving the conflict cannot be done easily in the website; you need to use either GitHub Desktop or an IDE with GitHub integration (You may have to do step 4 on Desktop or an IDE too). GitHub will create a version of the file that has all of the conflicting changes sectioned off using `<<<<<<<<`, `========`, and `>>>>>>>>` and labeled with the branches involved in the merge.
 
-6. Remove the automatically generated `<<<<<<<<`, `========`, `>>>>>>>>`, and branch labels. Modify the code as needed to make both your code and other people's changes work as intended. Save your changes, close the file (might not have to close it if using an IDE with GitHub built in instead of Desktop). 
+6. Remove the automatically generated `<<<<<<<<`, `========`, `>>>>>>>>`, and branch labels. Modify the code as needed to make both your code and other people's changes work as intended. Save your changes, close the file (might not have to close it if using an IDE with GitHub built in instead of Desktop). GitHub should now let you merge your branch.
+
+7. Once you are finished merging your code, delete the branch you had created. Make a new branch for future changes.
+
+I hope these instructions help you. I don't personally have much experience with merging branches and mostly wrote these steps from memory, but this should set you on the right path.
 
 ## Working with others on GitHub
 
