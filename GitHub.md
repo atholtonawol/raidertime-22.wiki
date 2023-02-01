@@ -16,7 +16,7 @@
 * Repl.it is another option for writing code online. I personally have never liked it much since it's a bit slow, but it does have GitHub integration and you can see if it works for you.
 * Semi-unrelated note: "Visual Studio" (often seen with the release year at the end of the name) and "Visual Studio Code" are two completely separate IDEs. Visual Studio is a heavier, more complicated IDE used for C++ and other languages. Visual Studio Code is a bit more general purpose, and works better for web design.
 
-## Using Branches
+## Branches
 
 Github repositories can be split into branches. A branch allows you to make test changes to the repository while developing, without affecting the main codebase. By default, every repository's main codebase is stored in the main branch. When you want to make a change to any file, you must create your own branch to work in. Once you are finished making your changes and know that your code works, your changes can be merged back into the main branch. If everybody were to work on the main branch at the same time, people's code would get overwritten.
 
@@ -24,7 +24,7 @@ For example, imagine you open a file called `login.php` to work on, and then you
 
 ### To use branches:
 
-1. 
+1. Create a new branch. This can be done on the GitHub website, GitHub desktop, or in most IDEs with GitHub integration. On the Github website on the main page of your repository, you should see the number of branches listed near the top left of your file list. Click on that, then click `New branch`. Branch source is the branch you want to make changes too, which will likely be main. 
 
 ## Working with others on GitHub
 
