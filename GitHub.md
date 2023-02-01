@@ -24,7 +24,19 @@ For example, imagine you open a file called `login.php` to work on, and then you
 
 ### To use branches:
 
-1. Create a new branch. This can be done on the GitHub website, GitHub desktop, or in most IDEs with GitHub integration. On the Github website on the main page of your repository, you should see the number of branches listed near the top left of your file list. Click on that, then click `New branch`. Branch source is the branch you want to make changes too, which will likely be main. 
+These instructions apply to the GitHub website, GitHub Desktop, and most IDEs with GitHub integration. I will refer to all of these as just "GitHub". Note that the specific locations and look of buttons I describe are referring to the website, but these buttons should exist on all GitHub platforms. You can also use the command line to handle git, but that's harder and if you know how to do that I assume you don't need these instructions.
+
+1. Create a new branch. On the Github website on the main page of your repository, you should see the number of branches listed near the top left of your file list. Click on that, then click `New branch`. Branch source is the branch you want to make changes too, which will likely be main. You can also create a new branch from the `Switch branches` tab.
+
+2. Back on the main repository page, the `Switch branches` tab is just to the left of the number of branches. It displays the name of your current branch (probably `main` if you have not created a branch). Use this to select the branch you just created.
+
+3. Make the desired changes to the code or any other files in the repository.
+
+4. Once you have finished and tested your code, click on the `Pull requests` tab in the repository and create a new pull request. Select the branch you just edited and the branch you are merging into (probably `main`). The arrow between them should be pointing towards the branch you are merging into, because you are merging from one branch into the other. Click `Create pull request` and if it is able to automatically merge, you are good to go.
+
+5. If the branches cannot automatically merge, you need to resolve the merge conflict. A conflict occurs when somebody else has pushed changes to the branch you are merging into, after you created your own branch. GitHub can't automatically know who's code should go where in the file. Resolving the conflict cannot be done easily in the website; you need to use either GitHub Desktop or an IDE with GitHub integration (You may have to do step 4 on Desktop or an IDE too). GitHub will create a version of the file that has all of the conflicting changes sectioned off using `<<<<<<<<`, `========`, and `>>>>>>>>` and labeled with the branches involved in the merge.
+
+6. Remove the automatically generated `<<<<<<<<`, `========`, `>>>>>>>>`, and branch labels. Modify the code as needed to make both your code and other people's changes work as intended. Save your changes, close the file (might not have to close it if using an IDE with GitHub built in instead of Desktop). 
 
 ## Working with others on GitHub
 
