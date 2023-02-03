@@ -44,7 +44,7 @@ I hope these instructions help you. I don't personally have much experience with
 
 ## Working with others on GitHub
 
-* Github users must be invited to collaborate on the repository. Users can be invited in the Collaborators tab in the repository settings. Setting the repository to public simply allows others to view your code, not edit it. (Plus, it would be a very bad idea to let anybody on the internet have the ability to edit the site.)
+* Github users must be invited to collaborate on the repository. Users can be invited in the Collaborators tab in the repository settings. Setting the repository to public simply allows others to view your code, not edit it. (Plus, it would be a very bad idea to let anybody on the internet have the ability to edit the site even if you could provide public editing access.)
 * I recommend that everyone logs on to their own GitHub accounts instead of everyone logging on to the atholtonawol account. This will help keep everyone's edits separated and make it easier to track who did what.
 * Dont edit files at the same time
 
