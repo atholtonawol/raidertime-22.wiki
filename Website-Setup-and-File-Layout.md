@@ -25,6 +25,22 @@ This is the file that Bluehost first loads when a person visits the website. Bec
 
 Because of this, *you do not need to edit `index.php` to make changes to the site unless you really know what you are doing.* Only make changes to `main.php`. 
 
+Full `index.php` contents, in case it gets overwritten:
+```php
+<html>
+    <head>
+        <base href="repositories/raidertime-22/" target="_blank">
+    </head>
+
+    <body>
+        <?php
+            require "repositories/raidertime-22/main.php";
+        ?>
+    </body>
+</html>
+```
+
+
 ### `main.php`
 The home page of the site. Every part of the website should either be in this file, or be in another file that is linked to by `main.php`.
 
